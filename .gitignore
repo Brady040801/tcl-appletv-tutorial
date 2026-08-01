@@ -1,0 +1,12 @@
+# Android 构建产物
+atv-launcher-shim/.tools/
+atv-launcher-shim/res.zip
+atv-launcher-shim/base.apk
+atv-launcher-shim/aligned.apk
+atv-launcher-shim/classes/
+atv-launcher-shim/dexout/
+atv-launcher-shim/debug.keystore
+atv-launcher-shim/AppleTV_Launcher.apk
+
+# macOS
+.DS_Store
